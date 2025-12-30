@@ -1,4 +1,5 @@
-﻿using FundooModel.Entities;
+﻿using Model_Layer.DTOs;
+using Model_Layer.Entities;
 using System;
 using System.Collections.Generic;
 using System.Linq;

@@ -1,7 +1,7 @@
 ﻿using System;
 using System.ComponentModel.DataAnnotations;
 
-namespace FundooModel.Entities
+namespace Model_Layer.Entities
 {
     public class User
     {

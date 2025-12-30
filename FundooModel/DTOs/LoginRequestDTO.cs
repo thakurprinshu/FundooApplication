@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace FundooModel.DTOs
+namespace Model_Layer.DTOs
 {
     public class LoginRequestDTO
     {

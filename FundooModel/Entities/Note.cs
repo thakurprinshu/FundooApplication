@@ -1,14 +1,14 @@
-﻿using System;
+﻿using Model_Layer.Entities;
+using System;
+using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-using System;
-using System.ComponentModel.DataAnnotations;
-using System.ComponentModel.DataAnnotations.Schema;
-
-namespace FundooModel.Entities
+namespace Model_Layer.Entities
 {
     public class Note
     {
@@ -31,6 +31,9 @@ namespace FundooModel.Entities
         public User User { get; set; }
         public DateTime CreatedAt { get; set; }
         public DateTime UpdatedAt { get; set; }
+
+        public ICollection<NoteLabel> NoteLabels { get; set; }
+        public ICollection<Collaborator> Collaborators { get; set; }
     }
 }
 

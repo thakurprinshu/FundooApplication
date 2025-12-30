@@ -5,7 +5,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace FundooModel.DTOs
+
+namespace Model_Layer.DTOs
 {
     public class RegisterRequestDTO
     {
@@ -25,7 +26,7 @@ namespace FundooModel.DTOs
         public string Email { get; set; }
 
         [Required(ErrorMessage = "Password is required")]
-        [MinLength(10, ErrorMessage = "Email cannot exceed 150 characters")]
+        [MinLength(10, ErrorMessage = "Password can't be less then 10 characters")]
         public string Password { get; set; }
     }
 }

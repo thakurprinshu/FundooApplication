@@ -1,5 +1,5 @@
 ﻿using Business_Logic_Layer;
-using FundooModel.DTOs;
+using Model_Layer.DTOs;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using System;
@@ -30,6 +30,20 @@ namespace FundooAPP.Controllers
         public IActionResult Login([FromBody] LoginRequestDTO dto)
         {
             return Ok(_service.Login(dto));
+        }
+        [HttpPost("forgot-password")]
+        [AllowAnonymous]
+        public IActionResult ForgotPassword([FromBody] ForgotPasswordRequestDTO dto)
+        {
+            _service.ForgotPassword(dto.Email);
+            return Ok("Reset password link sent to email");
+        }
+        [HttpPost("reset-password")]
+        [AllowAnonymous]
+        public IActionResult ResetPassword([FromBody] ResetPasswordDTO dto)
+        {
+            _service.ResetPassword(dto.Token, dto.NewPassword, dto.ConfirmPassword);
+            return Ok("Password reset successful");
         }
 
 

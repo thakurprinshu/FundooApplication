@@ -1,5 +1,5 @@
 ﻿using Data_Access_Layer.Context;
-using FundooModel.Entities;
+using Model_Layer.Entities;
 using System;
 using System.Collections.Generic;
 using System.Linq;
